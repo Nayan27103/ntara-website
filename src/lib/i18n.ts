@@ -1,0 +1,40 @@
+export type Locale = "en" | "es" | "fr";
+
+export const translations: Record<Locale, Record<string, string>> = {
+  en: {
+    heroTitle: "Building the Future with AI",
+    heroSubtitle: "Enterprise-grade technology solutions that transform businesses",
+    getStarted: "Get Started",
+    contactUs: "Contact Us",
+    about: "About Us",
+    services: "Our Services",
+    portfolio: "Portfolio",
+    learnMore: "Learn More",
+    subscribe: "Subscribe",
+    sendMessage: "Send Message",
+  },
+  es: {
+    heroTitle: "Construyendo el Futuro con IA",
+    heroSubtitle: "Soluciones tecnológicas empresariales que transforman negocios",
+    getStarted: "Comenzar",
+    contactUs: "Contáctanos",
+    about: "Nosotros",
+    services: "Servicios",
+    portfolio: "Portafolio",
+    learnMore: "Saber Más",
+    subscribe: "Suscribirse",
+    sendMessage: "Enviar Mensaje",
+  },
+  fr: {
+    heroTitle: "Construire l'Avenir avec l'IA",
+    heroSubtitle: "Solutions technologiques d'entreprise qui transforment les entreprises",
+    getStarted: "Commencer",
+    contactUs: "Nous Contacter",
+    about: "À Propos",
+    services: "Services",
+    portfolio: "Portfolio",
+    learnMore: "En Savoir Plus",
+    subscribe: "S'abonner",
+    sendMessage: "Envoyer",
+  },
+};
